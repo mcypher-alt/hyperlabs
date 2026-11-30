@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hypertrophy Labs — Лаборатория спортивной фармакологии</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Unbounded:wght@700;900&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body class="bg-slate-900 text-light">
+
+  <!-- 1. ШАПКА САЙТА (Header / Navbar) -->
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-slate-950-80 border-bottom border-secondary border-opacity-25">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2 fw-bold text-white" href="#">
+          <svg width="40" height="40" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M8.05773 19.2074H6.77124C6.29756 19.2074 5.91357 19.5914 5.91357 20.0651V40.6489C5.91357 41.1226 6.29756 41.5066 6.77124 41.5066H8.05773C8.5314 41.5066 8.91539 41.1226 8.91539 40.6489V20.0651C8.91539 19.5914 8.5314 19.2074 8.05773 19.2074Z" fill="#10B981"/>
+            <path d="M13.2037 14.9191H11.0596C10.5859 14.9191 10.2019 15.3031 10.2019 15.7767V44.9372C10.2019 45.4109 10.5859 45.7949 11.0596 45.7949H13.2037C13.6774 45.7949 14.0614 45.4109 14.0614 44.9372V15.7767C14.0614 15.3031 13.6774 14.9191 13.2037 14.9191Z" fill="#10B981"/>
+            <path d="M53.085 14.9191H50.9409C50.4672 14.9191 50.0832 15.3031 50.0832 15.7767V44.9372C50.0832 45.4109 50.4672 45.7949 50.9409 45.7949H53.085C53.5587 45.7949 53.9427 45.4109 53.9427 44.9372V15.7767C53.9427 15.3031 53.5587 14.9191 53.085 14.9191Z" fill="#10B981"/>
+            <path d="M57.3733 19.2074H56.0868C55.6132 19.2074 55.2292 19.5914 55.2292 20.0651V40.6489C55.2292 41.1226 55.6132 41.5066 56.0868 41.5066H57.3733C57.847 41.5066 58.231 41.1226 58.231 40.6489V20.0651C58.231 19.5914 57.847 19.2074 57.3733 19.2074Z" fill="#10B981"/>
+            <path d="M22.638 10.6307H17.492C16.7815 10.6307 16.2055 11.2067 16.2055 11.9172V48.7967C16.2055 49.5072 16.7815 50.0832 17.492 50.0832H22.638C23.3485 50.0832 23.9245 49.5072 23.9245 48.7967V11.9172C23.9245 11.2067 23.3485 10.6307 22.638 10.6307Z" fill="#F1F5F9"/>
+            <path d="M42.3643 10.6307H37.2183C36.5078 10.6307 35.9318 11.2067 35.9318 11.9172V48.7967C35.9318 49.5072 36.5078 50.0832 37.2183 50.0832H42.3643C43.0748 50.0832 43.6508 49.5072 43.6508 48.7967V11.9172C43.6508 11.2067 43.0748 10.6307 42.3643 10.6307Z" fill="#F1F5F9"/>
+            <path d="M56.5157 27.3552H3.34063C2.86696 27.3552 2.48297 27.7392 2.48297 28.2128V32.5011C2.48297 32.9748 2.86696 33.3588 3.34063 33.3588H56.5157C56.9893 33.3588 57.3733 32.9748 57.3733 32.5011V28.2128C57.3733 27.7392 56.9893 27.3552 56.5157 27.3552Z" fill="#10B981"/>
+            <path d="M2.05414 57.8022L57.8022 2.05414" stroke-width="5.81" stroke="#0F172A"/>
+          </svg>
+          <span>HYPERTROPHY <span class="text-success">LABS</span></span>
+        </a>
+
+        <button class="navbar-toggler border-secondary" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Переключить навигацию">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-3">
+            <li class="nav-item">
+              <a class="nav-link" href="#stats">Факты</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#protocols">Протоколы</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#reviews">Отзывы</a>
+            </li>
+          </ul>
+          <div class="d-flex flex-wrap gap-2">
+            <a class="btn btn-outline-light btn-sm px-3 py-2" href="#calculator">Калькулятор</a>
+            <a class="btn btn-success btn-sm px-3 py-2 fw-semibold custom-btn" href="#contact">Записаться на курс</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 2. ПЕРВЫЙ ЭКРАН (Hero Section) -->
+    <section class="hero-section text-center py-5">
+      <div class="container py-5">
+        <span class="badge bg-success-subtle text-success border border-success mb-3 px-3 py-2">
+          Клинически доказанная гипертрофия
+        </span>
+        <h1 class="display-4 fw-bold mb-4">
+          Зачем ждать генетику, если есть <span class="text-success">наука?</span>
+        </h1>
+        <p class="lead text-secondary mx-auto hero-desc mb-4">
+          Инновационный комплекс биохимического доминирования. Пропустите 5 лет застоя в зале за один уверенный сезон.
+        </p>
+        <div class="d-flex justify-content-center gap-3 flex-wrap">
+          <a href="#calculator" class="btn btn-success btn-lg px-4 shadow-sm custom-btn fw-bold">
+            Рассчитать дозировку
+          </a>
+          <a href="#protocols" class="btn btn-outline-secondary btn-lg px-4 text-light">
+            Изучить протоколы
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. БЛОК ДОКАЗАТЕЛЬНОЙ БАЗЫ И МЕТРИК (#stats) -->
+    <section id="stats" class="py-5 bg-black">
+      <div class="container">
+        <h2 class="text-center fw-bold mb-5">Клинически зафиксированные <span class="text-success">аномалии</span></h2>
+        <div class="row text-center g-4">
+          <div class="col-md-4">
+            <h3 class="display-5 fw-bold text-success">+45%</h3>
+            <p class="text-secondary mb-0">К ширине плеч в дверном проеме</p>
+          </div>
+          <div class="col-md-4">
+            <h3 class="display-5 fw-bold text-success">24/7</h3>
+            <p class="text-secondary mb-0">Анаболическое окно без закрытия</p>
+          </div>
+          <div class="col-md-4">
+            <h3 class="display-5 fw-bold text-success">0 мин</h3>
+            <p class="text-secondary mb-0">Оправданий на тему широкой кости</p>
+          </div>
+          <div class="col-md-4 mt-md-5">
+            <h3 class="display-5 fw-bold text-success">120%</h3>
+            <p class="text-secondary mb-0">Тестостерона от уровня серебряной гориллы</p>
+          </div>
+          <div class="col-md-4 mt-md-5">
+            <h3 class="display-5 fw-bold text-success">∞</h3>
+            <p class="text-secondary mb-0">Сломанных весов в районной поликлинике</p>
+          </div>
+          <div class="col-md-4 mt-md-5">
+            <h3 class="display-5 fw-bold text-success">3 сек</h3>
+            <p class="text-secondary mb-0">Время восстановления после мышечного отказа</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. БЛОК ПРИКЛАДНЫХ ПРОТОКОЛОВ (#protocols) -->
+    <section id="protocols" class="py-5">
+      <div class="container">
+        <h2 class="text-center fw-bold mb-5">Передовые протоколы</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card h-100 bg-black border-secondary text-light custom-card">
+              <div class="card-body p-4">
+                <div class="fs-1 mb-3">⚡</div>
+                <h5 class="card-title fw-bold">Мгновенный памп</h5>
+                <p class="card-text text-secondary">Кожа натягивается уже при распаковке посылки. Футболки размера M идут на тряпки.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 bg-black border-secondary text-light custom-card">
+              <div class="card-body p-4">
+                <div class="fs-1 mb-3">🧪</div>
+                <h5 class="card-title fw-bold">Синтез без пауз</h5>
+                <p class="card-text text-secondary">Мышцы растут, пока вы листаете мемы. Зал посещать желательно, но чисто из уважения к штанге.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 bg-black border-secondary text-light custom-card">
+              <div class="card-body p-4">
+                <div class="fs-1 mb-3">🦍</div>
+                <h5 class="card-title fw-bold">Челюсть Гигачада</h5>
+                <p class="card-text text-secondary">Побочный визуальный эффект: идеальная симметрия лица и способность колоть орехи взглядом.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. КАЛЬКУЛЯТОР (#calculator) — в единой гамме с протоколами -->
+    <section id="calculator" class="py-5">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-md-8 col-lg-6">
+            <div class="card bg-black border-secondary text-light custom-card rounded-4 overflow-hidden">
+              <div class="card-header bg-black border-secondary px-4 pt-4 pb-3">
+                <span class="badge bg-success-subtle text-success border border-success mb-2">Лабораторный калькулятор</span>
+                <h2 class="h4 fw-bold mb-0">Подбор протокола</h2>
+              </div>
+
+              <div class="card-body p-4">
+                <form id="dosageForm">
+                  <div class="mb-3">
+                    <label for="drugSelect" class="form-label text-secondary small fw-medium">Препарат доминирования</label>
+                    <select class="form-select form-select-lg bg-dark border-secondary text-light fs-6 shadow-none" id="drugSelect" required>
+                      <option value="" selected disabled>Выберите соединение...</option>
+                      <option value="Соло тестостерон">Соло тестостерон (Классика)</option>
+                      <option value="Метан">Метан (Завтрак чемпионов)</option>
+                      <option value="Тренболон">Тренболон (Ярость быка)</option>
+                      <option value="Дека">Дека (Суставы вечности)</option>
+                    </select>
+                  </div>
+
+                  <div class="mb-4">
+                    <label for="userWeight" class="form-label text-secondary small fw-medium">Текущая сухая/несухая масса (кг)</label>
+                    <div class="input-group input-group-lg">
+                      <input type="number" class="form-control bg-dark border-secondary text-light fs-6 shadow-none" id="userWeight" placeholder="85" required min="40" max="200">
+                      <span class="input-group-text bg-dark border-secondary text-secondary fs-6">кг</span>
+                    </div>
+                  </div>
+
+                  <button type="submit" class="btn btn-success btn-lg w-100 custom-btn fw-bold">Сгенерировать назначение</button>
+                </form>
+
+                <div id="dosageResult" class="mt-4 p-3 rounded-3 bg-success-subtle text-success border border-success d-none text-center"></div>
+              </div>
+
+              <div class="card-footer bg-black border-0 px-4 pb-4 pt-0 text-center">
+                <p class="text-secondary small mb-0" style="font-size: 0.75rem;">
+                  *Не является медицинской рекомендацией. Расчет произведен по квантовой формуле гипертрофии.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. БЛОК ОТЗЫВОВ ПОЛЬЗОВАТЕЛЕЙ (#reviews) -->
+    <section id="reviews" class="py-5 bg-black">
+      <div class="container">
+        <h2 class="text-center fw-bold mb-5">Подопытные, которыми мы <span class="text-success">гордимся</span></h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card h-100 bg-dark border-secondary text-light custom-card p-0 overflow-hidden">
+              <img src="images/client1.jpg" class="card-img-top review-cover" alt="Олег">
+              <div class="card-body p-4 text-center">
+                <h5 class="fw-bold mb-1">Олег «Гипертрофия»</h5>
+                <span class="text-success small mb-3 d-block">Стаж курса: 1 сезон</span>
+                <p class="text-secondary small mb-0 text-start">«Футболка лопнула прямо в пункте выдачи. Пришлось идти домой топлес.»</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100 bg-dark border-secondary text-light custom-card p-0 overflow-hidden">
+              <div id="beforeAfterSlider" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                  <div class="carousel-item active position-relative">
+                    <span class="badge bg-danger position-absolute top-0 start-0 m-3 fs-6 shadow">ДО (гриф 40 кг)</span>
+                    <img src="images/before.jpg" class="d-block w-100 review-cover" alt="До курса">
+                  </div>
+                  <div class="carousel-item position-relative">
+                    <span class="badge bg-success position-absolute top-0 start-0 m-3 fs-6 shadow">ПОСЛЕ (машина)</span>
+                    <img src="images/after.jpg" class="d-block w-100 review-cover" alt="После курса">
+                  </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#beforeAfterSlider" data-bs-slide="prev">
+                  <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Предыдущий</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#beforeAfterSlider" data-bs-slide="next">
+                  <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Следующий</span>
+                </button>
+              </div>
+
+              <div class="card-body p-4 text-center">
+                <h5 class="fw-bold mb-1">Илья «Мастодонт»</h5>
+                <span class="text-success small mb-3 d-block">Стаж курса: 2 месяца</span>
+                <p class="text-secondary small mb-0 text-start">
+                  «Раньше я был тенью: гриф 40 кг намертво придавливал меня к скамье. Пакеты с кефиром для мамы ощущались как адская фермерская прогулка.
+                  <br><br>
+                  После одного протокола я вырвал дверь в парадной. Теперь я несу пакеты, маму и кассиршу на одной руке. Спасибо, наука!»
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100 bg-dark border-secondary text-light custom-card p-0 overflow-hidden">
+              <img src="images/client3.jpg" class="card-img-top review-cover" alt="Сергей">
+              <div class="card-body p-4 text-center">
+                <h5 class="fw-bold mb-1">Сергей «Дельта»</h5>
+                <span class="text-success small mb-3 d-block">Стаж курса: 4 дня</span>
+                <p class="text-secondary small mb-0 text-start">«Мышцы растут быстрее, чем я успеваю покупать новую одежду. Взглядом раскалываю фундук.»</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. БЛОК С ФОРМОЙ СБОРА ЗАЯВОК (#contact) -->
+    <section id="contact" class="py-5">
+      <div class="container py-5">
+        <div class="row justify-content-center">
+          <div class="col-md-8 col-lg-6">
+            <div class="card bg-black border-secondary text-light custom-card p-4">
+              <div class="card-body">
+                <h2 class="text-center fw-bold mb-4">Начать <span class="text-success">трансформацию</span></h2>
+                <p class="text-center text-secondary mb-4">Оставьте заявку, и наш лаборант свяжется с вами для подбора индивидуального протокола.</p>
+                
+                <div id="successMessage" class="alert alert-success bg-success-subtle text-success border-success d-none" role="alert">
+                  <h4 class="alert-heading fw-bold">Заявка принята!</h4>
+                  <p class="mb-0">Наш специалист уже выехал к вам с партией креатина. Ждите звонка!</p>
+                </div>
+
+                <form id="contactForm">
+                  <div class="mb-3">
+                    <label for="userName" class="form-label text-secondary small">Ваше имя (или прозвище в зале)</label>
+                    <input type="text" class="form-control bg-dark border-secondary text-light shadow-none" id="userName" placeholder="Например: Артем Трапеция" required>
+                  </div>
+                  <div class="mb-4">
+                    <label for="userEmail" class="form-label text-secondary small">Электронная почта</label>
+                    <input type="email" class="form-control bg-dark border-secondary text-light shadow-none" id="userEmail" placeholder="gigachad@mail.ru" required>
+                  </div>
+                  <button type="submit" class="btn btn-success w-100 btn-lg custom-btn fw-bold">Записаться на курс</button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. ПОДВАЛ САЙТА (Footer) -->
+  <footer class="py-4 text-center text-secondary small bg-black border-top border-secondary border-opacity-25">
+    <div class="container">
+      <p class="mb-0">Дисклеймер: Сайт создан исключительно в учебных целях и не является реальным проектом по продаже спортивной фармакологии.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
